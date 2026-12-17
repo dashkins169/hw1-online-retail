@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "train_end": "2011-08-31",
+  "val_end": "2011-10-15",
+  "test_end": "2011-12-09",
+  "context": 56,
+  "horizon": 14,
+  "items_per_group": 75,
+  "min_active_train_days": 12,
+  "min_train_units": 75,
+  "activity_thresholds": [
+    0.12,
+    0.35
+  ],
+  "train_stride": 5,
+  "validation_stride": 7,
+  "test_stride": 7,
+  "batch_size": 256,
+  "hidden_size": 40,
+  "epochs": 12,
+  "patience": 3,
+  "learning_rate": 0.002,
+  "weight_decay": 0.0001,
+  "baseline_weeks": [
+    6,
+    8,
+    12
+  ],
+  "seasonal_skip": 0.35,
+  "seasonal_skip_candidates": [
+    0.0,
+    0.35
+  ]
+}
